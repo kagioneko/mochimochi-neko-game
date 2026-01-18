@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>もちもち猫ゲーム 🐱</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Matter.js 物理演算ライブラリ -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>🐱 もちもち猫ゲーム 🐱</h1>
+            <div class="score-board">
+                <div class="score">
+                    <span class="score-label">スコア</span>
+                    <span class="score-value" id="score">0</span>
+                </div>
+                <div class="next-cat">
+                    <span class="next-label">つぎの猫</span>
+                    <div class="next-preview" id="next-preview"></div>
+                </div>
+            </div>
+        </header>
+        
+        <div class="game-area">
+            <div class="drop-guide" id="drop-guide">
+                <div class="guide-line"></div>
+                <div class="preview-cat" id="preview-cat"></div>
+            </div>
+            <canvas id="game-canvas"></canvas>
+        </div>
+        
+        <div class="game-info">
+            <div class="cat-evolution">
+                <span>進化: </span>
+                <div class="evolution-chain" id="evolution-chain"></div>
+            </div>
+        </div>
+        
+        <!-- ゲームオーバーモーダル -->
+        <div class="game-over-modal" id="game-over-modal">
+            <div class="modal-content">
+                <h2>ゲームオーバー！</h2>
+                <p>スコア: <span id="final-score">0</span></p>
+                <button class="restart-btn" id="restart-btn">もう一度遊ぶ 🐱</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
